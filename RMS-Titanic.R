@@ -1,4 +1,4 @@
-setwd("/Users/rakinsadaftab/Library/CloudStorage/OneDrive-AmericanInternationalUniversity-Bangladesh/11th\ Semester/Data\ Science/Project")
+# Set the working directory to this project folder before running
 
 rmstitanic <- read.csv("Titanic - Modified.csv")
 
